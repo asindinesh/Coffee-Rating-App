@@ -122,6 +122,10 @@ The database is initialized automatically when the Flask application starts. Ini
 
 ## 👨‍💻 Author
 
+Asin Dinesh
+
+GitHub: https://github.com/asindinesh
+
 Developed as a Full Stack Development practice project.
 
 ---
