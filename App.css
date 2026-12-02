@@ -1,0 +1,171 @@
+
+#root {
+  min-height: 100vh;
+}
+
+.app {
+  min-height: 100vh;
+  background: #f8f3eb;
+}
+
+.header {
+  background: #38251c;
+  color: white;
+  padding: 22px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+}
+
+.header p {
+  color: #d8c4ad;
+  margin-top: 6px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 45px 20px;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.tag {
+  color: #a36b40;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  color: #38251c;
+  font-size: 38px;
+  margin: 15px 0;
+}
+
+.hero p {
+  color: #75685e;
+  line-height: 1.7;
+}
+
+.total-votes {
+  display: inline-block;
+  background: #ead9c5;
+  color: #563823;
+  padding: 12px 22px;
+  border-radius: 25px;
+  margin-top: 20px;
+}
+
+.coffee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 25px;
+}
+
+.coffee-card {
+  background: white;
+  border-radius: 18px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(65, 43, 27, 0.08);
+  transition: transform 0.2s;
+}
+
+.coffee-card:hover {
+  transform: translateY(-6px);
+}
+
+.coffee-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.coffee-card h2 {
+  color: #38251c;
+  margin-bottom: 20px;
+}
+
+.vote-count {
+  margin: 20px 0;
+}
+
+.vote-count span {
+  font-size: 32px;
+  font-weight: bold;
+  color: #a36b40;
+}
+
+.vote-count p {
+  color: #88796d;
+  font-size: 14px;
+}
+
+.vote-button {
+  background: #75472b;
+  color: white;
+  border: none;
+  padding: 13px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 15px;
+  width: 100%;
+  transition: background 0.2s;
+}
+
+.vote-button:hover:not(:disabled) {
+  background: #4b2d1d;
+}
+
+.vote-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.loading {
+  text-align: center;
+  padding: 100px 20px;
+  font-size: 20px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 60px;
+  color: #88796d;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 29px;
+  }
+
+  .container {
+    padding: 30px 15px;
+  }
+}
+.popular-badge {
+  display: inline-block;
+  background: #fff0c2;
+  color: #805500;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
